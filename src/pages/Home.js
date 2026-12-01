@@ -5,10 +5,10 @@ function Home() {
     <div className="home">
 
       <section className="about">
-        <h1>A Yajat Kumar Chowdary</h1>
-        <img src="/profile.jpg" alt="Profile" className="profile-pic" /><p>
-          I am currently pursuing a Bachelor's degree in Artificial Intelligence
-          at Mahindra University. My interest in AI began during my late high school
+        <h1>Yajat Kumar</h1>
+        <img src={`${process.env.PUBLIC_URL}/profile.jpg`} alt="Profile" className="profile-pic" /><p>
+          I am a final-year student pursuing a Bachelor's degree in Artificial Intelligence
+          at Mahindra University (graduating 2027). My interest in AI began during my late high school
           years, when I was first introduced to the idea that machines could "think"
           and make decisions. For me, AI is not just a field of study, but a space
           that can reshape understanding and solve real-world problems.
@@ -24,27 +24,30 @@ function Home() {
         <h2>Research Interests</h2>
         <p>
           My research interests lie in Natural Language Processing, Machine Learning,
-          and the practical application of AI to solve real-world problems — particularly
-          in information extraction, fraud detection, and intelligent systems.
+          and the practical application of AI to solve real-world problems, particularly
+          in retrieval-augmented generation (RAG), LLM-based systems, information extraction
+          and fraud detection.
         </p>
       </section>
 
       <section className="skills">
         <h2>Skills</h2>
         <ul>
-          <li>C, C#, Python, Java</li>
-          <li>Unity Hub, SQL</li>
-          <li>React, Node.js, TypeScript</li>
-          <li>Canva AI — presentations and visual data assets</li>
+          <li><strong>Languages:</strong> Python, Java, SQL</li>
+          <li><strong>ML &amp; Deep Learning:</strong> PyTorch, Scikit-learn, XGBoost, LightGBM, NumPy, Pandas</li>
+          <li><strong>LLMs &amp; NLP:</strong> RAG, Sentence Transformers, ChromaDB, Gemini API</li>
+          <li><strong>Backend &amp; Databases:</strong> FastAPI, REST APIs, PostgreSQL, MySQL, MongoDB</li>
+          <li><strong>Frontend:</strong> React</li>
+          <li><strong>Tools &amp; DevOps:</strong> Git, GitHub Actions, Docker, SLURM</li>
         </ul>
       </section>
 
       <section className="details">
-        <h2>Personal Details</h2>
+        <h2>Contact</h2>
         <ul>
-          <li><strong>Phone:</strong> 7989801093</li>
-          <li><strong>Personal Email:</strong> yajatkumar005@gmail.com</li>
-          <li><strong>College Email:</strong> se23uari014@mahindrauniversity.edu.in</li>
+          <li><strong>Email:</strong> <a href="mailto:yajatkumar005@gmail.com">yajatkumar005@gmail.com</a></li>
+          <li><strong>GitHub:</strong> <a href="https://github.com/YajatKumar2" target="_blank" rel="noreferrer">github.com/YajatKumar2</a></li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yajat-kumar-154414285" target="_blank" rel="noreferrer">linkedin.com/in/yajat-kumar-154414285</a></li>
         </ul>
       </section>
 

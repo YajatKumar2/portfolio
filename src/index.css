@@ -145,3 +145,28 @@ section ul li {
 .project-card a:hover {
   text-decoration: underline;
 }
+section ul li a,
+.other-projects a {
+  color: #e94560;
+  text-decoration: none;
+}
+
+section ul li a:hover,
+.other-projects a:hover {
+  text-decoration: underline;
+}
+
+.projects h2 {
+  color: #1a1a2e;
+  margin-top: 40px;
+  margin-bottom: 12px;
+}
+
+.other-projects {
+  list-style: none;
+  padding: 0;
+}
+
+.other-projects li {
+  padding: 6px 0;
+}
